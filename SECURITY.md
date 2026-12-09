@@ -191,9 +191,13 @@ publicly disclosed.
 
 ### Non-Public Vulnerabilities
 
-If a vulnerability appears to be not publicly known or disclosed, the repository
-maintainers will engage and the reporter is requested to honor an embargo period
-in which the vulnerability is keep private until a fix can be released and
+Keep the report private during assessment. If Maintainers approve the
+[public fix workflow][public-fix-workflow], they will share the public pull
+request link in the private report once it is open.
+
+For non-public vulnerabilities handled through the advisory workflow,
+repository maintainers will engage with the reporter and ask them to keep the
+vulnerability private during the embargo until a fix can be released and
 disclosed in an orderly manner. If the reporter has a need to disclose the
 vulnerability further, perhaps for a security conference or other obligation,
 they are asked to negotiate the disclosure date with the maintainers fixing the
@@ -215,3 +219,5 @@ For more information, please see the
 on GitHub.
 
 [gh-organization]: https://github.com/open-telemetry
+[public-fix-workflow]:
+  https://github.com/open-telemetry/sig-security/blob/main/security-response.md#public-fixes-for-confirmed-vulnerabilities
